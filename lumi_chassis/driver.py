@@ -337,7 +337,6 @@ class LumiChassisDriver:
             tf = TransformStamped()
             if stamp is not None:
                 tf.header.stamp = stamp
-                tf.transform.header.stamp = stamp
             tf.header.frame_id = self.cfg["odom_frame"]
             tf.child_frame_id = self.cfg["base_frame"]
             tf.transform.translation.x = pose[0]
