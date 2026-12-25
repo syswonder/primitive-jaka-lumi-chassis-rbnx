@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **Archived / Migrated to Monorepo**: This repository has been migrated into [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev) (`dev` branch) and is frozen for archival. All future development, bug fixes, and issues are tracked in the monorepo.
+>
+> - **New location**: [`primitives/chassis/jaka_lumi/`](https://github.com/syswonder/robonix/tree/dev/primitives/chassis/jaka_lumi/)
+> - **Merged PR(s)**: [#482](https://github.com/syswonder/robonix/pull/482) (`d6f1c52500`)
+> - **Last standalone version**: `main` @ `9bc5ba7c56`
+>
+> **How to switch**:
+> 1. Clone or pull `syswonder/robonix` (`dev` branch) and export `ROBONIX_SOURCE_PATH="$(pwd -P)"`.
+> 2. In your `robonix_manifest.yaml`, replace the `url`/`branch` entry for this repository with `path: ${ROBONIX_SOURCE_PATH}/primitives/chassis/jaka_lumi`.
+
 # primitive-jaka-lumi-chassis-rbnx
 
 Robonix package for the JAKA Lumi differential-drive chassis. It adapts the
